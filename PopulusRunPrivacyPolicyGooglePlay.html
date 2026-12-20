@@ -27,20 +27,28 @@
       <li><a href="https://policies.google.com/privacy">Google Play Services and Google Play Games</a></li>
     </ul>
 
+    <p><strong>In-app purchases</strong></p>
+    <p>We use Unity In-App Purchasing to offer and restore purchases. According to
+      <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/google-play-data-safety">Unity’s data disclosure</a>,
+      this service can process user and device identifiers, purchase history, crash logs,
+      diagnostics and performance data to operate and improve the service. It can also process
+      approximate location temporarily. These data are separate from your Google Play Games saves.</p>
+
     <p><strong>Google Play Games achievements</strong></p>
     <p>You can play Populus Run without signing in to Google Play Games. Depending on your settings,
       Google may sign you in automatically. Google uses a player ID specific to Populus Run to link
-      your achievements to your Play Games profile across devices. Populus Run does not request
+      your achievements and cloud saves to your Play Games profile across devices. Populus Run does not request
       your email address from Play Games.</p>
     <p>When you are signed in, Populus Run sends Google the ID of each achievement you unlock.
       For chapter achievements, it also sends the number of levels you have completed in each chapter.
       Google encrypts these updates in transit and stores your progress with your Play Games profile.
       Populus Run can also report achievements you earned while signed out, based on the save you
-      select on your device. This feature does not upload your full save file.</p>
+      select on your device. Cloud saves are synced separately as described below.</p>
     <p>If you open the Play Games diagnostics panel, Populus Run reads and displays your player ID,
-      unlocked achievements and chapter progress on your device to help troubleshoot syncing.
+      unlocked achievements, chapter progress and save sync status on your device to help troubleshoot syncing.
       Closing the panel clears the display. The game does not write your player ID to your save file
-      or send it to FIFTYTWO servers. Diagnostic logs may include achievement IDs, progress and errors.
+      or send it to FIFTYTWO servers. Diagnostic logs may include achievement IDs, slot numbers,
+      game progress, play time, sync results and errors.
       Google also collects analytics and diagnostic data to improve Play Games services.</p>
     <p>You can <a href="https://support.google.com/googleplay/answer/3129346">manage automatic sign-in
       and who can see your game activity</a> in your Play Games settings.
@@ -48,6 +56,31 @@
       data for Populus Run</a>. Deleting your local save leaves your Play Games achievements intact.
       If you delete your Play Games data but keep a local save, achievements from that save may
       reappear the next time you play while signed in.</p>
+
+    <p><strong>Google Play Games cloud saves</strong></p>
+    <p>Populus Run keeps your progress on your device. When you sign in, the game automatically
+      checks Google Play Games for saved progress and syncs up to three save slots. This lets you
+      restore a game after reinstalling the app or continue on another Android device using the
+      same Play Games profile. Progress made offline can sync when you reconnect.</p>
+    <p>Each cloud save can include your level and mission progress, bosses defeated, secrets
+      collected, Hardcore results, play time, when you last played, and the state of the in-game
+      coin shop. The game also sends information to track resets and deletions, a short description
+      and a cover image that can show a scene from your game. The cover does not come from your
+      camera or photo library. Cloud saves do not include your device settings or purchase receipts.</p>
+    <p>Populus Run stores a hash of the first verified player ID on the device to keep local saves
+      linked to that profile. If you switch to a different Play Games profile, the game pauses
+      syncing these saves. Google encrypts the data in transit and stores cloud saves on its
+      servers. The game does not send these saves to FIFTYTWO servers.</p>
+    <p>On the first sync, the game can combine existing progress on your device with progress
+      from the same cloud slot. A slot with progress that has never synced can populate an empty
+      or previously deleted cloud slot. Changes can take time to reach your other devices.</p>
+    <p>Clearing app data or uninstalling the game removes local saves but leaves cloud saves
+      available for restoration. Deleting a linked slot in the game syncs the deletion to other
+      devices. The game keeps a reset marker to prevent older synced copies from restoring that slot.
+      It may keep a local backup when replacing a save, until that backup is overwritten or you
+      clear the app’s data. To remove the game’s data from your Play Games profile, follow
+      <a href="https://support.google.com/googleplay/answer/9130646">Google’s deletion instructions</a>.
+      Local progress left on a device may sync again the next time you play while signed in.</p>
 
     <p><strong>Log Data</strong></p> <p> We want to inform you that whenever you use our Service, in a case of
                     an error in the app we collect data and information (through third party products) on your phone
